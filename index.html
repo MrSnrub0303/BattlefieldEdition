@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Age of Empires III: Battlefield Edition</title>
+<meta name="description" content="Fight Age of Empires III's battles on foot, in first or third person. Free for Windows, with Age of Empires III: Definitive Edition.">
+<meta property="og:title" content="Age of Empires III: Battlefield Edition">
+<meta property="og:description" content="Fight Age of Empires III's battles on foot, in first or third person. Free, for up to 32 players.">
+<meta property="og:image" content="https://mrsnrub0303.github.io/BattlefieldEdition/hero.jpg">
+<style>
+  @font-face { font-family: Trajan; src: url(trajan.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+  :root { --bg: #14110d; --panel: #1d1914; --ink: #e9dfcc; --muted: #b3a58c; --gold: #d4a64a; --gold-hi: #f0c86a; --rule: #3a3125; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  a { color: var(--gold-hi); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header { position: relative; background: #000 url(hero.jpg) center 35% / cover no-repeat; }
+  header::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,17,13,.2), rgba(20,17,13,.6) 55%, var(--bg)); }
+  header .wrap { position: relative; z-index: 1; padding-top: 70px; padding-bottom: 36px; text-align: center; }
+  header img { width: min(600px, 94%); filter: drop-shadow(0 4px 14px rgba(0,0,0,.8)); }
+  header p { font-size: 20px; color: #f6eedd; margin: 14px auto 0; max-width: 560px; text-shadow: 0 2px 6px rgba(0,0,0,.9); }
+  h2 { font: 700 21px/1.3 Trajan, Georgia, serif; text-transform: uppercase; letter-spacing: .05em; color: var(--gold); margin: 40px 0 12px; }
+  .download { text-align: center; margin: 26px 0 8px; }
+  .button { display: inline-block; padding: 16px 40px; background: linear-gradient(180deg, #e7bd62, #b8862f); color: #1a120a; text-decoration: none;
+            font: 700 19px/1 Trajan, Georgia, serif; letter-spacing: .08em; text-transform: uppercase; border: 1px solid #f6d68c;
+            box-shadow: 0 3px 0 #6b4c18, 0 8px 22px rgba(0,0,0,.5); }
+  .button:hover { background: linear-gradient(180deg, #f0c86a, #c4913a); }
+  .button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .meta { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  .needs { background: var(--panel); border: 1px solid var(--rule); border-left: 3px solid var(--gold); padding: 16px 22px; margin: 26px 0; }
+  .needs b { color: var(--gold-hi); }
+  .needs ul { margin: 6px 0 0; padding-left: 20px; }
+  ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 0; }
+  ol.steps li { counter-increment: step; position: relative; padding: 0 0 18px 52px; }
+  ol.steps li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; border-radius: 50%;
+                        border: 1px solid var(--gold); color: var(--gold-hi); font: 700 16px/32px Trajan, Georgia, serif; text-align: center; }
+  ol.steps b { color: #fff; }
+  .note { color: var(--muted); font-size: 15px; }
+  .video { position: relative; padding-top: 56.25%; border: 1px solid var(--rule); background: #000; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  dl { margin: 0; } dt { font-weight: 600; color: #fff; margin-top: 16px; } dd { margin: 4px 0 0; color: var(--ink); }
+  footer { border-top: 1px solid var(--rule); margin-top: 48px; padding: 22px 0 40px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 600px) { body { font-size: 16px; } header .wrap { padding-top: 40px; } .button { padding: 15px 26px; font-size: 17px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="logo.png" alt="Age of Empires III: Battlefield Edition">
+    <p>Fight Age of Empires III's battles on foot, in first or third person. Free, for up to 32 players.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="download">
+    <a class="button" id="download" href="https://github.com/MrSnrub0303/BattlefieldEdition/releases/latest/download/BattlefieldEdition-Setup.exe">Download for Windows</a>
+    <div class="meta" id="meta">Free &middot; Windows installer &middot; about 63 MB</div>
+  </div>
+
+  <div class="needs">
+    <b>Before you start, you'll need:</b>
+    <ul>
+      <li><b>Age of Empires III: Definitive Edition</b>, installed through Steam or the Xbox app. Battlefield Edition uses its art and sounds, so you need the game itself.</li>
+      <li>A Windows 10 or 11 PC.</li>
+      <li>Steam running and signed in, if you want to play online.</li>
+    </ul>
+  </div>
+
+  <h2>Installing</h2>
+  <ol class="steps">
+    <li><b>Download the installer</b> with the button above and open it.</li>
+    <li><b>If Windows says "Windows protected your PC"</b>, click <b>More info</b>, then <b>Run anyway</b>. This shows up for small games that haven't paid for a code-signing certificate. The game is free and has no ads or accounts.</li>
+    <li><b>Click Install</b>, then <b>Finish</b>. The game starts and finds your Age of Empires III on its own. If it can't, it asks you to point it to the folder.</li>
+  </ol>
+  <p class="note">There's a desktop shortcut after installing. Updates download by themselves when you start the game, so there's nothing to keep up with.</p>
+
+  <h2>Watch the trailer</h2>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/JDxYr-XIqhk" title="Battlefield Edition trailer" loading="lazy"
+    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+  <h2>What you get</h2>
+  <dl>
+    <dt>Infantry, cavalry and artillery</dt>
+    <dd>Fight as Musketeers, Grenadiers, Hussars and many more from 17 civilizations, or crew the cannons yourself.</dd>
+    <dt>Four ways to play</dt>
+    <dd>Supremacy, Blitz, Deathmatch, and Survival, where you and your friends hold out against waves of native warriors.</dd>
+    <dt>Online or alone</dt>
+    <dd>Host a battle on Steam for up to 32 players, or play offline against the AI. AI soldiers fill out every battle.</dd>
+  </dl>
+
+  <h2>Questions</h2>
+  <dl>
+    <dt>Is it really free?</dt>
+    <dd>Yes. It's a fan project and it isn't for sale. You only need your own copy of Age of Empires III: Definitive Edition.</dd>
+    <dt>Can I check the download?</dt>
+    <dd>Every version is published on <a href="https://github.com/MrSnrub0303/BattlefieldEdition/releases">GitHub</a>, along with a file listing its checksum, so you can see exactly what you're getting.</dd>
+    <dt>How do I uninstall it?</dt>
+    <dd>Open Windows Settings, then Apps, find "Age of Empires III: Battlefield Edition" and click Uninstall.</dd>
+  </dl>
+
+  <div class="download">
+    <a class="button" href="https://github.com/MrSnrub0303/BattlefieldEdition/releases/latest/download/BattlefieldEdition-Setup.exe">Download for Windows</a>
+  </div>
+
+  <footer>
+    Age of Empires III: Battlefield Edition is a free fan project made under Microsoft's Game Content Usage Rules, using assets
+    from Age of Empires III: Definitive Edition. It is not endorsed by or affiliated with Microsoft. It is free and not for sale.
+  </footer>
+</main>
+
+<script>
+  // The newest version and its size, from GitHub (the static line stays if this can't be reached).
+  fetch("https://api.github.com/repos/MrSnrub0303/BattlefieldEdition/releases/latest")
+    .then(r => r.ok ? r.json() : null)
+    .then(release => {
+      if (!release) return;
+      const setup = (release.assets || []).find(a => a.name === "BattlefieldEdition-Setup.exe");
+      if (!setup) return;
+      const mb = Math.round(setup.size / 1048576);
+      document.getElementById("meta").textContent = `Version ${release.tag_name.replace(/^v/, "")} · Free · Windows installer · ${mb} MB`;
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>
